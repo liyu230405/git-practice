@@ -5,4 +5,4 @@
 ## 个人介绍
 
 - 姓名：liyu230405
-- 方向：材料计算 / AI for Science
+- 方向：材料计算 / AI for Science（更新）
